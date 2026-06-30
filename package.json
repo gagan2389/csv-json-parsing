@@ -1,0 +1,54 @@
+{
+	"name": "excel-json-parsing",
+	"version": "1.0.0",
+	"description": "Zero-dependency, browser-native converter: CSV / Excel (.xlsx) / XML to JSON, with configurable header row, column selection and field renaming.",
+	"type": "module",
+	"main": "file-to-json.js",
+	"module": "file-to-json.js",
+	"types": "file-to-json.d.ts",
+	"exports": {
+		".": {
+			"types": "./file-to-json.d.ts",
+			"import": "./file-to-json.js",
+			"default": "./file-to-json.js"
+		}
+	},
+	"files": [
+		"file-to-json.js",
+		"file-to-json.d.ts",
+		"README.md",
+		"LICENSE"
+	],
+	"sideEffects": false,
+	"scripts": {
+		"demo": "npx --yes serve ."
+	},
+	"keywords": [
+		"csv",
+		"csv-to-json",
+		"xlsx",
+		"excel",
+		"excel-to-json",
+		"xml",
+		"xml-to-json",
+		"json",
+		"parser",
+		"converter",
+		"spreadsheet",
+		"browser",
+		"zero-dependency"
+	],
+	"author": "Gagan Gupta",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/gagan2389/csv-json-parsing.git"
+	},
+	"bugs": {
+		"url": "https://github.com/gagan2389/csv-json-parsing/issues"
+	},
+	"homepage": "https://github.com/gagan2389/csv-json-parsing#readme",
+	"engines": {
+		"node": ">=18"
+	}
+}
